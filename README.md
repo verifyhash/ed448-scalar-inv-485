@@ -1,5 +1,7 @@
 # Ed448 Scalar Inversion (`L - 2`): 485-Op Addition Chain (`439 S + 46 M`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25074433.svg)](https://doi.org/10.5281/zenodo.25074433)
+
 Author: **VerifyHash** (<https://verifyhash.com>)  
 Date: 2026
 
@@ -36,6 +38,10 @@ python3 verify.py
 ```
 
 Rebuilds the chain from 1, checks that it ends at exactly `L - 2` with 439 squarings and 46 multiplications, and checks 100 random modular inverses.
+
+## Cite
+
+VerifyHash (2026). *Ed448 scalar inversion (L - 2): a 485-operation addition chain (439 S + 46 M).* Zenodo. <https://doi.org/10.5281/zenodo.25074433>
 
 ## License
 
