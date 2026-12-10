@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these addition chains, please cite them as below."
+title: "Ed448 scalar inversion (L - 2): a 485-operation addition chain (439 S + 46 M)"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/verifyhash/ed448-scalar-inv-485"
+url: "https://verifyhash.com/research/ed448-scalar-inv-485/"
+abstract: "Constant-time Fermat addition chain for inversion modulo the Ed448 group order (L - 2): 485 = 439 S + 46 M; 19 operations shorter than mmcloughlin/addchain v0.4.0 (504 = 442 S + 62 M), with a zero-dependency Python verifier."
+keywords:
+  - addition chain
+  - Ed448
+  - Curve448
+  - Goldilocks
+  - scalar inversion
+  - Fermat inversion
+  - constant-time
+  - elliptic curve cryptography
