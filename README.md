@@ -20,7 +20,7 @@ L - 2 = 0x3fffffffffffffffffffffffffffffffffffffffffffffffffffffff7cca23e9c44edb
 | [mmcloughlin/addchain](https://github.com/mmcloughlin/addchain) v0.4.0 | 504 = 442 S + 62 M | 415.60 |
 | **This chain** | **485 = 439 S + 46 M** | **397.20** |
 
-19 operations shorter than addchain v0.4.0, with fewer squarings (−3) and fewer multiplications (−16), so it is cheaper at every S/M cost ratio. additionchains.com lists no chain for this exponent. The length is not proved optimal.
+19 operations shorter than addchain v0.4.0, with fewer squarings (−3) and fewer multiplications (−16), so it is cheaper at every S/M cost ratio. Since 10 December 2026 this chain is listed for Ed448 scalar inversion at [additionchains.com](https://additionchains.com/LargeChains.html). The length is not proved optimal.
 
 Ed448 signatures (RFC 8032) do not invert scalars. The chain is for protocols that need a constant-time inverse modulo $L$ (for example blinding, threshold or VRF-style constructions over Ed448 / decaf448).
 
